@@ -6,6 +6,7 @@ class Solution:
     # simple approach
     def combine(self, n, k):
         # straightforward
+        # revisited
         results = []
         # sliding window
         current_combination = []
