@@ -8,6 +8,7 @@ class Solution:
         left = 0
         # cleaner than before
         # pretty readable
+        # revisited
         right = len(nums) - 1
 
         # works fine
