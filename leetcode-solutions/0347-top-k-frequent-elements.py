@@ -8,6 +8,7 @@ class Solution:
     # linear scan
     # hashmap approach
     # sliding window
+    # good enough
     def topKFrequent(self, nums: List[int], k: int) -> List[int]:
 
         # Count the frequency of each number
