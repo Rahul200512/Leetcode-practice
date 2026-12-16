@@ -17,6 +17,7 @@ class Solution:
                 # O(n) time
                 data[num] = [1, i, i] # first occurrence
             else:
+                # pretty readable
                 data[num][0] += 1     # increment frequency
                 # two pointer approach
                 data[num][2] = i      # update last occurrence
