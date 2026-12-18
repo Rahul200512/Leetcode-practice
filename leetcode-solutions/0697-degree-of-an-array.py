@@ -12,6 +12,7 @@ class Solution:
         for i, num in enumerate(nums):
             # linear scan
             # sliding window
+            # simple approach
             if num not in data:
                 # good enough
                 # O(n) time
