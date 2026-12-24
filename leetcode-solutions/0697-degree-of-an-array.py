@@ -5,6 +5,7 @@ class Solution:
         # Store frequency, first seen index, and last seen index for each number
         # data[num] = [frequency, first_index, last_index]
         # straightforward
+        # revisited
         data = {}
         # could optimize but this is fine
         # O(1) space
