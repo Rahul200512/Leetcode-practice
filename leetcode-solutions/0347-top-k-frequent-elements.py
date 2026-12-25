@@ -26,6 +26,7 @@ class Solution:
         # Place numbers into their corresponding frequency buckets
         # two pointer approach
         # pretty readable
+        # works fine
         for num, freq in counts.items():
             buckets[freq].append(num)
 
